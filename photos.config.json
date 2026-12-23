@@ -1,0 +1,18 @@
+{
+  "photos": [
+    {"name": "moor", "master": "hero-wide", "ratio": "2688:1520", "width": 2560, "widths": [1200, 1800, 2560], "quality": 72},
+    {"name": "moor-tall", "master": "hero-phone", "ratio": "1520:2688", "width": 1170, "widths": [540, 780, 1170], "quality": 66},
+    {"name": "catch", "master": "catch-g", "ratio": "4:5", "width": 1200, "widths": [480, 800, 1200], "quality": 60},
+    {"name": "brush", "master": "brush", "ratio": "3:2", "width": 1500, "widths": [640, 1000, 1500], "quality": 50},
+    {"name": "girth", "master": "girth", "ratio": "4:5", "width": 1000, "widths": [480, 720, 1000], "quality": 52},
+    {"name": "walk", "master": "walk-g", "ratio": "4:5", "width": 1200, "widths": [480, 800, 1200], "quality": 48},
+    {"name": "trot", "master": "trot-g", "ratio": "3:2", "width": 1500, "widths": [640, 1000, 1500], "quality": 50},
+    {"name": "away", "master": "away", "ratio": "4:5", "width": 1100, "widths": [480, 760, 1100], "quality": 50},
+    {"name": "neck", "master": "neck-g", "ratio": "16:9", "width": 2400, "widths": [900, 1600, 2400], "quality": 50},
+    {"name": "horses", "master": "horses", "ratio": "2688:1152", "width": 2600, "widths": [1100, 1800, 2600], "quality": 66},
+    {"name": "pegs", "master": "pegs-g", "ratio": "2688:1520", "width": 2400, "widths": [1000, 1700, 2400], "quality": 50},
+    {"name": "ears", "master": "ears-g", "ratio": "16:9", "width": 2400, "widths": [900, 1600, 2400], "quality": 50},
+    {"name": "lane", "master": "lane-g", "ratio": "3:2", "width": 1900, "widths": [700, 1300, 1900], "quality": 48},
+    {"name": "loose", "master": "loose-g", "ratio": "2688:1152", "width": 2400, "widths": [1000, 1700, 2400], "quality": 64}
+  ]
+}

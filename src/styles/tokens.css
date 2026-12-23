@@ -1,0 +1,83 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* Page */
+  --paper: #e6e8e3; /* fog: also the exact colour of the fog in the photographs */
+  --raised: #eff0ec;
+  --ink: #1f2b20; /* headings and buttons' text on pale */
+  --soft: #35432f; /* reading text: 8.4:1 on fog, 5.6:1 on hay */
+  --muted: #55624f; /* small text on fog only */
+  --line: rgb(44 58 44 / 0.3);
+  --dark: #2c3a2c; /* loden */
+  --on-dark: #eceee9;
+  --on-dark-muted: #bcc5b8;
+  --hay: #c9bd94;
+  --danger: #9b2c1f;
+
+  --accent: #8f5226; /* saddle */
+  --on-accent: #f1f2ee;
+  --accent-ink: #82491f;
+  --accent-light: #dba679;
+
+  /* Type */
+  --font-display: 'Sorts Mill Goudy', 'Goudy Old Style', Georgia, serif;
+  --font-text: 'Ysabeau Variable', 'Gill Sans', 'Segoe UI', sans-serif;
+  --font-label: var(--font-text);
+
+  /* Shape and rhythm */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --gutter: clamp(1.25rem, 4.4vw, 5.5rem);
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --head: 4.25rem; /* the header's height */
+
+  /* The first screen: --hy is where the horizon lies (the header stands on it), --pic the photograph's height.
+     The numbers are measured on the pictures: the horizon at 78.9 % of the wide one and 68.3 % of the tall one. */
+  --screen: 100svh;
+  --hy: calc(var(--screen) * 0.755);
+  --pic: max(var(--hy) / 0.789, (var(--screen) - var(--hy)) / 0.211, 100vw / 1.768);
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--paper);
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: var(--muted);
+  --bk-line: var(--line);
+  --bk-line-strong: #8a8a86; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: var(--raised);
+  --bk-wash: color-mix(in srgb, var(--accent) 8%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--accent-ink);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--bk-bg);
+  --bk-head-ink: var(--bk-ink);
+  --bk-head-line: var(--bk-line);
+  --bk-summary-bg: var(--raised);
+  --bk-summary-ink: var(--bk-ink);
+  --bk-summary-muted: var(--bk-muted);
+  --bk-summary-line: var(--bk-line);
+  --bk-veil: rgb(31 43 32 / 0.55);
+  --bk-radius: var(--radius);
+  --bk-radius-lg: var(--radius-lg);
+  --bk-day-radius: var(--radius);
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 400;
+  --bk-title-tracking: -0.01em;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-label);
+  --bk-label-weight: 500;
+  --bk-label-size: 1rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 38%; /* split layout: the brand pane's width */
+}
+/* The demo's floating bar (demos only) never covers the foot of the first screen. */
+:root:has(.bdock) { --screen: calc(100svh - 4.75rem); }
+/* Phones and upright tablets: the tall photograph. Same query as TALL in Hero.tsx and the preloads in index.html. */
+@media (max-width: 799px), (max-aspect-ratio: 1/1) {
+  :root {
+    --hy: calc(var(--screen) * 0.66);
+    --pic: max(var(--hy) / 0.683, (var(--screen) - var(--hy)) / 0.317, 100vw / 0.5655);
+  }
+}

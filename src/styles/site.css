@@ -445,3 +445,19 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 400; color: var(
 }
 /* Upright tablets: less bare wall between the weather and the pegs. */
 @media (min-width: 600px) and (max-width: 799px) { .wall { margin-top: -20vw; } }
+
+/* A long business name wraps between its words inside the header on phones; a name that fits on one line looks the same as before. */
+@media (max-width: 767.98px) {
+  .head {
+    height: auto;
+    min-height: var(--head);
+  }
+
+  .head__name {
+    flex-shrink: 1000;
+    min-width: min-content;
+    margin-block: -0.3rem;
+    white-space: normal;
+    text-wrap: balance;
+  }
+}
